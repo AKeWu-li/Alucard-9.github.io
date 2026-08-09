@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://blog.liiz.top/2026/08/10/408%E9%97%AE%E9%A2%98%EF%BC%88%E4%B8%80%EF%BC%89/</loc>
+    
+    <lastmod>2026-08-09</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.liiz.top/2025/10/15/3DGS/</loc>
     
     <lastmod>2026-07-24</lastmod>
@@ -166,7 +175,7 @@
 
   <url>
     <loc>https://blog.liiz.top/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -174,105 +183,112 @@
   
   <url>
     <loc>https://blog.liiz.top/tags/3DGS/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/LLM/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/Linux/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/Markdown/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/Mybatis/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/Hexo/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/GitHub/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/yilia/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/Spring/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/Spring-MVC/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/ThinkPHP/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/Tomcat/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/Windows/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/SpringBoot/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/tags/Git/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.liiz.top/tags/408/</loc>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -281,21 +297,28 @@
   
   <url>
     <loc>https://blog.liiz.top/categories/3D-Reconstruction/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/categories/Base/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://blog.liiz.top/categories/Java/</loc>
-    <lastmod>2026-07-24</lastmod>
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.liiz.top/categories/408/</loc>
+    <lastmod>2026-08-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
